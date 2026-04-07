@@ -1,0 +1,22 @@
+name: email-automation-env
+version: 1.0
+
+observation_space:
+  email_text: string
+  sender_type: string
+  priority: string
+  detected_intent: string
+
+action_space:
+  type: discrete
+  actions:
+    - classify_email
+    - send_reply
+    - schedule_meeting
+    - mark_as_spam
+    - escalate
+
+tasks:
+  - easy
+  - medium
+  - hard
